@@ -1,0 +1,22 @@
+body {
+  font-family: Arial;
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+h1 { color: red;}
+input, button {
+  font-size: 16px;
+  padding: 8px;
+}
+#tambah { 
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: blue;
+    color: white;
+}
+
+li {
+  margin: 8px 0;
+}
